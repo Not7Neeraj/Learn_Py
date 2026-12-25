@@ -1,4 +1,5 @@
-![Python Zero to Hero](assets/python-zero-to-hero-banner.png)
+![Python Zero to Hero](Python%20Zero%20to%20Hero_%20Learn,%20Code,%20Build.png)
+
 # 🐍 Python Zero to Hero
 
 <p align="center">
