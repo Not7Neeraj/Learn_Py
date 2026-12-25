@@ -1,3 +1,4 @@
+![Python Zero to Hero](assets/python-zero-to-hero-banner.png)
 # 🐍 Python Zero to Hero
 
 <p align="center">
