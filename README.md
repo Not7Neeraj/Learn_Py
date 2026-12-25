@@ -21,11 +21,28 @@ A free, structured Python learning resource featuring a complete 12–13 hour vi
 - Error handling
 - Practical projects
 
-## 🎥 Complete Video Course
+## 🎥 Complete Python Video Course
 
-**Coming soon!**
+Learn Python with **Bro Code's free full course**.
 
-A complete 12–13 hour Python video course, organized into easy-to-follow chapters.
+[▶️ Watch the Complete Python Course](https://youtu.be/XKHEtdqhLK8)
+
+**Original Creator:** [Bro Code](https://www.youtube.com/@BroCodez)
+
+**Course:** Python Full Course for free
+
+### What this course covers
+
+- Python fundamentals
+- Variables and data types
+- Loops and functions
+- Data structures
+- Object-oriented programming
+- Advanced Python concepts
+- GUI development with Tkinter
+- Practical programming projects
+
+*All video content belongs to its original creator. This repository is an independent learning companion.*
 
 ## 🗺️ Learning Roadmap
 
